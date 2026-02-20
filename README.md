@@ -38,7 +38,7 @@ A production-ready, real-time healthcare platform with secure patient records, Q
 | OTP Sessions | Redis TTL-based, single-use |
 | CORS | Configured per environment |
 
-## 🧬 Outbreak Detection Engine
+## Outbreak Detection Engine
 
 ### Algorithm 1: Moving Average Spike Detection
 ```
