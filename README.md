@@ -1,10 +1,10 @@
-# 🏥 Smart Healthcare History & Disease Surveillance System
+#  Smart Healthcare History & Disease Surveillance System
 
 A production-ready, real-time healthcare platform with secure patient records, QR-based health cards, and AI-powered outbreak detection.
 
 ---
 
-## 📐 System Architecture
+##  System Architecture
 
 ```
 ┌─────────────────────────────────────────────────────┐
@@ -26,7 +26,7 @@ A production-ready, real-time healthcare platform with secure patient records, Q
 └───────┘  └───────┘  └────────┘
 ```
 
-## 🔒 Security Architecture
+## Security Architecture
 
 | Feature | Implementation |
 |---------|---------------|
@@ -60,7 +60,7 @@ Both algorithms run automatically via `BackgroundTasks` after every new diagnosi
 
 ---
 
-## 🗄️ Database Schema
+## Database Schema
 
 ```sql
 users          → phone, email, role, password_hash
@@ -74,7 +74,7 @@ audit_logs     → user_id, action, ip, resource
 
 ---
 
-## 🚀 Quick Start (Local)
+## Quick Start (Local)
 
 ### Prerequisites
 - Python 3.12+
@@ -126,7 +126,7 @@ Visit: http://localhost:3000
 
 ---
 
-## 🐳 Docker Deployment (Recommended)
+## Docker Deployment (Recommended)
 
 ```bash
 # Clone and configure
@@ -150,7 +150,7 @@ Services:
 
 ---
 
-## 🔑 Demo Credentials (after seed)
+## Demo Credentials (after seed)
 
 | Role    | Phone          | Password     |
 |---------|---------------|--------------|
@@ -160,7 +160,7 @@ Services:
 
 ---
 
-## 📡 WebSocket Events
+## WebSocket Events
 
 | Event | Direction | Payload |
 |-------|-----------|---------|
@@ -183,7 +183,7 @@ ws://localhost:8000/ws/doctor?token={jwt}
 
 ---
 
-## 📁 Folder Structure
+## Folder Structure
 
 ```
 healthcare-system/
@@ -243,7 +243,7 @@ healthcare-system/
 
 ---
 
-## 🌐 API Endpoints
+## API Endpoints
 
 | Method | Endpoint | Auth | Description |
 |--------|----------|------|-------------|
@@ -264,7 +264,7 @@ healthcare-system/
 
 ---
 
-## 🛡️ Production Checklist
+## Production Checklist
 
 - [ ] Set strong `SECRET_KEY`, `AES_KEY`, `QR_SIGN_SECRET` in env
 - [ ] Configure Twilio SMS credentials
@@ -279,7 +279,7 @@ healthcare-system/
 
 ---
 
-## 📊 Tech Stack Summary
+## Tech Stack Summary
 
 | Layer | Technology |
 |-------|-----------|
@@ -302,6 +302,3 @@ healthcare-system/
 | QR Scanner | html5-qrcode |
 | Deployment | Docker + Docker Compose + Nginx |
 
----
-
-Made with ❤️ — Production-scalable, hackathon-ready healthcare infrastructure.
