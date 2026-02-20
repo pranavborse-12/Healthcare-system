@@ -1,4 +1,4 @@
-#  Smart Healthcare History & Disease Surveillance System
+# HealthTrak : A Smart Healthcare History & Disease Surveillance System
 
 A production-ready, real-time healthcare platform with secure patient records, QR-based health cards, and AI-powered outbreak detection.
 
