@@ -45,7 +45,7 @@ export default function LoginPage() {
     },
     {
       id: 'doctor',
-      title: 'I am a Provider',
+      title: 'I am a Doctor',
       description: 'View patient records and manage your schedule.',
       icon: Stethoscope,
       demo: '+919876543210 / Doctor@1234!'
